@@ -4,15 +4,17 @@
       "version": "https://github.com/Tryliom/Colorless-Core.git",
       "depth": 0,
       "source": "git",
-      "dependencies": {},
-      "hash": "e7d0d807442b72e6169caa2bebcb1286b07be974"
+      "dependencies": {
+        "com.unity.render-pipelines.universal": "17.5.0"
+      },
+      "hash": "f0b85e88d2a4842c9a76ec11d32de1b26af7b56a"
     },
     "com.tryliom.my-inspector": {
       "version": "https://github.com/Tryliom/MyInspector.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "259e8f92bcbe09debc1e69200e3333fa2fed8e2e"
+      "hash": "235e4c49bfd5af22c83d753e6f5d7ba3298b1891"
     },
     "com.unity.2d.animation": {
       "version": "15.1.0",
