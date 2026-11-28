@@ -318,7 +318,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2079624519403020189}
-  - component: {fileID: 1339647751087473652}
   - component: {fileID: 5771904011464044856}
   - component: {fileID: 7001415926878144592}
   m_Layer: 0
@@ -349,28 +348,6 @@ Transform:
   - {fileID: 3071232426431911218}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &1339647751087473652
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3247638670378054047}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 8a97795034ad62d4ebfe65a578a1f243, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!58 &5771904011464044856
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -652,11 +629,15 @@ MonoBehaviour:
   - {fileID: 4568222837148091848}
   - {fileID: 5284287247394909576}
   _projectileSpawnPoint: {fileID: 1278869126520881204}
+  _materialType: 0
+  _customMaterial: {fileID: 0}
   _idleAnimation: []
   _attackAnimation: []
   _postAttackAnimation: []
   _chargedAttackAnimation: []
   _chargedPostAttackAnimation: []
+  _toolAnimationType: 0
+  _toolLayerSources: []
   _weaponId:
     _value: colorless_odyssey:none
   _rarity: 0
@@ -683,6 +664,9 @@ MonoBehaviour:
   FixedOffsetFromPlayer: {x: 0, y: 0}
   AnimatorRadiusOffset: 0
   DisableRotationAnimation: 0
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &4041807075537452149
 GameObject:
   m_ObjectHideFlags: 0

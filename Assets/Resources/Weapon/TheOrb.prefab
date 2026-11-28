@@ -1,0 +1,1003 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &794593793482433728
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1857652356544585717, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.x
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 1857652356544585717, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.y
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 1857652356544585717, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 8a7d5b36e13613144af50a80f44a1d5f, type: 3}
+    - target: {fileID: 1857652356544585717, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2079624519403020189, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3071232426431911218, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.566
+      objectReference: {fileID: 0}
+    - target: {fileID: 3247638670378054047, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Name
+      value: TheOrb
+      objectReference: {fileID: 0}
+    - target: {fileID: 3645509970998729159, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.x
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 3645509970998729159, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.y
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 3645509970998729159, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ac45f980a0fdd684488fb22f524c3807, type: 3}
+    - target: {fileID: 3645509970998729159, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _rarity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _attackSpeed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _damage.Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _weaponSound
+      value: 1014
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _damage.Value
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _isManaWeapon
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _weaponHandType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _damage.MaxValue
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaCostPerShot
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _weaponId._value
+      value: my_mod:the_orb
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: 'managedReferences[-2]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _scalingStats.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _idleAnimation.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _toolLayerSources.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: '_toolLayerSources.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2800000, guid: ac45f980a0fdd684488fb22f524c3807, type: 3}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: '_toolLayerSources.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2800000, guid: 8a7d5b36e13613144af50a80f44a1d5f, type: 3}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: '_toolLayerSources.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2800000, guid: 927865750c0eb5245aec8ca526f95298, type: 3}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ChanceToUse
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0]._description
+      value: Spawn a static orb at the mouse position, scaling up then down
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootCount.Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootCount.Value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _idleAnimation.Array.data[0].Sprites.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _idleAnimation.Array.data[1].Sprites.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _idleAnimation.Array.data[2].Sprites.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootCount.MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: '_idleAnimation.Array.data[0].Sprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: ac45f980a0fdd684488fb22f524c3807, type: 3}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: '_idleAnimation.Array.data[1].Sprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 8a7d5b36e13613144af50a80f44a1d5f, type: 3}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: '_idleAnimation.Array.data[2].Sprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 927865750c0eb5245aec8ca526f95298, type: 3}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.Knockback
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.DamageRatio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ShootNearMouse
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootCount.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.NearMouseRadius
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AttackSpeedRatio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.LifeTimeRange.Value
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.DisableShootParticles
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.RotationAnimationType
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.LifeTimeRange.MaxValue
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.MouseRadiusPerProjectiles
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileNumberRange.Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSpeedRange.Value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileNumberRange.Value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AdditionalStats._pierceShots
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.Id._value
+      value: my_mod:test_orb
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSpeedRange.MaxValue
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileNumberRange.MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemies
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AdditionalStats.ShowModifiedOnly
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AttackRotationCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AttackRotationCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AttackRotationCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.ScaleRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.RadiusRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.RadiusXRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.RadiusYRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.RaySettings.Settings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileNumberRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.RaySettings.Settings.GrowSpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.FollowSpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.FollowLifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AttackRotationCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._clampToMaxDuration
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AttackRotationCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0].MultiplyToTotalStats
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AttackRotationCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.ScaleRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.RadiusRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.RadiusXRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.RadiusYRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.RaySettings.Settings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.RaySettings.Settings.GrowSpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.DurationBeforeActivationRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.FollowSpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.InwardStrength
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.FollowLifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._statsOverTime.ShowModifiedOnly
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.TangentialStrength
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.MinDistanceToSender
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.AmountRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.TrajectorySettings.Trajectory.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.TrajectorySettings.Trajectory.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.TrajectorySettings.Trajectory.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.AmountRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._statsOverTime._projectileSizePercentage
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.DurationBeforeActivationRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.InwardStrength
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.SpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].time
+      value: 0.08931623
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].time
+      value: 0.9362389
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[3].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].value
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].value
+      value: 2.090041
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[3].value
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[0].inSlope
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].inSlope
+      value: 0.21288885
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].inSlope
+      value: 0.55201805
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.TangentialStrength
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.SpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[0].outSlope
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].outSlope
+      value: 0.21288885
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].inWeight
+      value: 0.14875712
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].outSlope
+      value: 0.55201805
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.MinDistanceToSender
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ConcentratedSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].outWeight
+      value: 0.14607129
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.AmountRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.TrajectorySettings.Trajectory.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.TrajectorySettings.Trajectory.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].tangentMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].tangentMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.TrajectorySettings.Trajectory.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ConcentratedSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.AmountRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ProjectileOverTimeSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.SpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ProjectileOverTimeSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.SpeedRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ConcentratedSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.LifeTimeRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ReturnToSenderSettings.InwardStrength
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ConcentratedSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ProjectileOverTimeSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ReturnToSenderSettings.InwardStrength
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ReturnToSenderSettings.TangentialStrength
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ReturnToSenderSettings.MinDistanceToSender
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.TrajectorySettings.Trajectory.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ProjectileOverTimeSettings
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.TrajectorySettings.Trajectory.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ReturnToSenderSettings.TangentialStrength
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.TrajectorySettings.Trajectory.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ReturnToSenderSettings.MinDistanceToSender
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.TrajectorySettings.Trajectory.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.TrajectorySettings.Trajectory.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.TrajectorySettings.Trajectory.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.PullingForce
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ReturnToSenderSettings.InwardStrength
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.BackForceBoost
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.SpeedThreshold
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.PullingDuration
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.CenterPullWeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ReturnToSenderSettings.InwardStrength
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ReturnToSenderSettings.TangentialStrength
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.ReturnToSenderSettings.MinDistanceToSender
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.FrontForceReduction
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.TrajectorySettings.Trajectory.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.TrajectorySettings.Trajectory.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ReturnToSenderSettings.TangentialStrength
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.Settings.TrajectorySettings.Trajectory.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.ReturnToSenderSettings.MinDistanceToSender
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.PullEnemiesSettings.ForceMultiplierWithSize
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.TrajectorySettings.Trajectory.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.TrajectorySettings.Trajectory.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ConcentratedProjectileSettings.Settings.TrajectorySettings.Trajectory.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7229970969354862533, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.x
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 7229970969354862533, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.y
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 7229970969354862533, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 6ffc777b1caf22642b0689986852484e, type: 3}
+    - target: {fileID: 7229970969354862533, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7356372741810253138, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.x
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 7356372741810253138, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Size.y
+      value: 1.46875
+      objectReference: {fileID: 0}
+    - target: {fileID: 7356372741810253138, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 927865750c0eb5245aec8ca526f95298, type: 3}
+    - target: {fileID: 7356372741810253138, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}

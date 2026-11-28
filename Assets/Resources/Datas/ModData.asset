@@ -12,5 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 43f7df04af969b848907319f1f1f5aae, type: 3}
   m_Name: ModData
   m_EditorClassIdentifier: Assembly-CSharp::ModData
-  Projectiles: []
-  Weapons: []
+  Projectiles:
+  - {fileID: 3490035604882501544, guid: 873b3a92ed7c4774f9eb031cf1b834de, type: 3}
+  Weapons:
+  - {fileID: 7650754200205634704, guid: a58b20999a2968346b81abcbf734662c, type: 3}
+  Rays: []
+  Aoes: []
