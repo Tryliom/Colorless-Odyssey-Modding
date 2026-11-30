@@ -542,7 +542,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._statsOverTime._projectileSizePercentage
-      value: 3
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.DurationBeforeActivationRange.Type
@@ -574,7 +574,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].time
-      value: 0.08931623
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].time
@@ -590,7 +590,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[0].value
-      value: 1
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].value
@@ -622,7 +622,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].inSlope
-      value: 0.55201805
+      value: 0.04362313
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.FrontForceReduction
@@ -650,11 +650,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].inWeight
-      value: 0.14875712
+      value: 0.17459902
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].outSlope
-      value: 0.55201805
+      value: 0.04362313
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.MinDistanceToSender
@@ -999,5 +999,179 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3247638670378054047, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8785547410070116317}
   m_SourcePrefab: {fileID: 100100000, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+--- !u!1 &2744689923888289119 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3247638670378054047, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+  m_PrefabInstance: {fileID: 794593793482433728}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8785547410070116317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2744689923888289119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01d440bf604244d8a9c3aab8e51db1b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CustomWeaponExample
+  _statsGainForProjectileOnHit:
+    ShowModifiedOnly: 1
+    _redHeartContainers: 0
+    _redHearts: 0
+    _shields: 0
+    _greenHearts: 0
+    _yellowHearts: 0
+    _speed: 0
+    _criticalChance: 0
+    _criticalDamage: 0
+    _attackSpeedPercentage: 0
+    _totalDamagePercentage: 0
+    _weaponDamagePercentage: 0
+    _speedPercentage: 0
+    _elementalDamagePercentage: 0
+    _normalDamage: 0
+    _normalDamagePercentage: 0
+    _fireDamage: 0
+    _fireDamagePercentage: 0
+    _frostDamage: 0
+    _frostDamagePercentage: 0
+    _electricDamage: 0
+    _electricDamagePercentage: 0
+    _poisonDamage: 0
+    _poisonDamagePercentage: 0
+    _soulDamage: 0
+    _soulDamagePercentage: 0
+    _projectileSpeedPercentage: 0
+    _projectileSizePercentage: 0.1
+    _projectileRangePercentage: 0.05
+    _projectileKnockbackPercentage: 0
+    _projectileBounceDamagePercentage: 0
+    _angularSpeed: 0
+    _projectileNumber: 0
+    _homingShots: 0
+    _pierceShots: 0
+    _bouncingShots: 0
+    _ricochet: 0
+    _passThroughWall: 0
+    _controlledShots: 0
+    _dashCharges: 0
+    _dashCooldownReductionPercentage: 0
+    _aoeDamagePercentage: 0
+    _aoeRadiusPercentage: 0
+    _aoeCriticalChance: 0
+    _aoeRefire: 0
+    _chanceToShootAgain: 0
+    _ammoPercentage: 0
+    _ammo: 0
+    _maxEnergy: 0
+    _maxEnergyPercentage: 0
+    _energyPerShot: 0
+    _energyPerShotPercentage: 0
+    _manaMax: 0
+    _manaMaxPercentage: 0
+    _manaRegeneration: 0
+    _manaRegenerationPercentage: 0
+    _manaCost: 0
+    _manaCostPercentage: 0
+    _goldGainPercentage: 0
+    _luck: 0
+    _executionRate: 0
+    _dodgeChance: 0
+    _summonDamagePercentage: 0
+    _summonHealthPercentage: 0
+    _summonSpeedPercentage: 0
+    _summonAttackSpeedPercentage: 0
+    _summonHealingPercentage: 0
+    _summonArmorPercentage: 0
+    _summonArmorFlat: 0
+    _summonLifestealPercentage: 0
+    _summonDodgeChance: 0
+    _summonDamageReduction: 0
+    _maxSummon: 0
+    _summonExperience: 0
+    _armorPenetrationPercentage: 0
+    _armorPenetrationFlat: 0
+  _statsGainForWeaponOnKill:
+    ShowModifiedOnly: 1
+    _redHeartContainers: 0
+    _redHearts: 0
+    _shields: 0
+    _greenHearts: 0
+    _yellowHearts: 0
+    _speed: 0
+    _criticalChance: 0.01
+    _criticalDamage: 0
+    _attackSpeedPercentage: 0
+    _totalDamagePercentage: 0
+    _weaponDamagePercentage: 0
+    _speedPercentage: 0
+    _elementalDamagePercentage: 0
+    _normalDamage: 0
+    _normalDamagePercentage: 0
+    _fireDamage: 0
+    _fireDamagePercentage: 0
+    _frostDamage: 0
+    _frostDamagePercentage: 0
+    _electricDamage: 0
+    _electricDamagePercentage: 0
+    _poisonDamage: 0
+    _poisonDamagePercentage: 0
+    _soulDamage: 0
+    _soulDamagePercentage: 0
+    _projectileSpeedPercentage: 0
+    _projectileSizePercentage: 0
+    _projectileRangePercentage: 0
+    _projectileKnockbackPercentage: 0
+    _projectileBounceDamagePercentage: 0
+    _angularSpeed: 0
+    _projectileNumber: 0
+    _homingShots: 0
+    _pierceShots: 0
+    _bouncingShots: 0
+    _ricochet: 0
+    _passThroughWall: 0
+    _controlledShots: 0
+    _dashCharges: 0
+    _dashCooldownReductionPercentage: 0
+    _aoeDamagePercentage: 0
+    _aoeRadiusPercentage: 0
+    _aoeCriticalChance: 0
+    _aoeRefire: 0
+    _chanceToShootAgain: 0
+    _ammoPercentage: 0
+    _ammo: 0
+    _maxEnergy: 0
+    _maxEnergyPercentage: 0
+    _energyPerShot: 0
+    _energyPerShotPercentage: 0
+    _manaMax: 0
+    _manaMaxPercentage: 0
+    _manaRegeneration: 0
+    _manaRegenerationPercentage: 0
+    _manaCost: 0
+    _manaCostPercentage: 0
+    _goldGainPercentage: 0
+    _luck: 0
+    _executionRate: 0
+    _dodgeChance: 0
+    _summonDamagePercentage: 0
+    _summonHealthPercentage: 0
+    _summonSpeedPercentage: 0
+    _summonAttackSpeedPercentage: 0
+    _summonHealingPercentage: 0
+    _summonArmorPercentage: 0
+    _summonArmorFlat: 0
+    _summonLifestealPercentage: 0
+    _summonDodgeChance: 0
+    _summonDamageReduction: 0
+    _maxSummon: 0
+    _summonExperience: 0
+    _armorPenetrationPercentage: 0
+    _armorPenetrationFlat: 0

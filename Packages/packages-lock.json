@@ -7,14 +7,14 @@
       "dependencies": {
         "com.unity.render-pipelines.universal": "17.5.0"
       },
-      "hash": "17249da9480cf308e84e749231ce4be9ced26e99"
+      "hash": "f4c15947e30575c084e684196740125c1b6c1f0b"
     },
     "com.tryliom.my-inspector": {
       "version": "https://github.com/Tryliom/MyInspector.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "fb0b0a99e8395327009b8870a72779d38d802261"
+      "hash": "dccf25e1c6135bf1c55cb7888ba4368ae96bd4e6"
     },
     "com.unity.2d.animation": {
       "version": "15.1.0",

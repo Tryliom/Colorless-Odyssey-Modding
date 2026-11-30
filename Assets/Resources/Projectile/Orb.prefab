@@ -21,12 +21,28 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: _rotate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: _hitCollider
       value: 
       objectReference: {fileID: 3401793842707540495}
     - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: _rotationSpeed
+      value: 38
+      objectReference: {fileID: 0}
+    - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: _projectileId._value
       value: my_mod:test_orb
+      objectReference: {fileID: 0}
+    - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: _rotationMaxMultiplier
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: _increaseRotationOverTime
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7128804737446370222, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: m_LocalPosition.x
