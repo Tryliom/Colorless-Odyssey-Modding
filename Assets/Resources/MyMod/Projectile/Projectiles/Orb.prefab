@@ -15,7 +15,7 @@ PrefabInstance:
     - target: {fileID: 3460369254490933491, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 969edfc500156034aa295f6bd366df99, type: 3}
+      objectReference: {fileID: 21300000, guid: 7b76db63150b00640bb93754a508d8e8, type: 3}
     - target: {fileID: 3460369254490933491, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: m_WasSpriteAssigned
       value: 1
@@ -30,18 +30,38 @@ PrefabInstance:
       objectReference: {fileID: 3401793842707540495}
     - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: _rotationSpeed
-      value: 38
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: _projectileId._value
       value: my_mod:test_orb
       objectReference: {fileID: 0}
     - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: _randomizeRotationSign
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: _rotationMaxMultiplier
-      value: 5
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3640582644958243215, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: _increaseRotationOverTime
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4284677345906139995, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 06365e6eb62b05141bf47650c1973f8f, type: 3}
+    - target: {fileID: 4284677345906139995, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7111978468265596190, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 951ed0fd9b3f41b42bef468db3867b3e, type: 3}
+    - target: {fileID: 7111978468265596190, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: m_WasSpriteAssigned
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7128804737446370222, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
@@ -83,6 +103,14 @@ PrefabInstance:
     - target: {fileID: 7128804737446370222, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8465316831762778386, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 355f47be5a08ec749b512c1009d2527e, type: 3}
+    - target: {fileID: 8465316831762778386, guid: 0cac53562f61eb749b62288587bc0e11, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -15,17 +15,21 @@ namespace MyMod
         
 			RunData.GameEvents.OnProjectileHit.Add(OnProjectileHit);
 			RunData.GameEvents.OnEnemyDeath.Add(OnEnemyDeath);
-        
+		}
+
+		// Saved data is applied right after instantiation, so it is not available yet in Awake/OnEnable
+		private void Start()
+		{
 			if (_kills > 0)
 			{
 				var stats = new StatsData(_statsGainForWeaponOnKill);
-	        
+
 				stats.Multiply(_kills);
-			
-				Weapon.InsideWeaponStats.AddStats(stats);
+
+				Weapon.AdditionalStats.AddStats(stats);
 			}
 		}
-    
+
 		private void OnDisable()
 		{
 			RunData.GameEvents.OnProjectileHit.Remove(OnProjectileHit);
@@ -51,7 +55,7 @@ namespace MyMod
 			if (!enemy.CountsAsKill) return;
 			if (!enemy.IsAnEnemy()) return;
 
-			Weapon.InsideWeaponStats.AddStats(_statsGainForWeaponOnKill);
+			Weapon.AdditionalStats.AddStats(_statsGainForWeaponOnKill);
 			_kills++;
 		}
 	}

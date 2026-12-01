@@ -270,7 +270,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSpeedRange.Value
-      value: 0
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileNumberRange.Value
@@ -286,7 +286,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSpeedRange.MaxValue
-      value: 0
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileNumberRange.MaxValue
@@ -302,7 +302,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.AdditionalStats.ShowModifiedOnly
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.AttackRotationCurve.m_PreInfinity
@@ -322,6 +322,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.RadiusRange.Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.AdditionalStats._attackSpeedPercentage
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
@@ -502,7 +506,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.size
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.ProjectileSettings.TrajectorySettings.Trajectory.m_PostInfinity
@@ -542,7 +546,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._statsOverTime._projectileSizePercentage
-      value: 1.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.DurationBeforeActivationRange.Type
@@ -574,11 +578,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].time
-      value: 0.2
+      value: 0.9362389
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].time
-      value: 0.9362389
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[3].time
@@ -594,11 +598,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].value
-      value: 2
+      value: 2.090041
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].value
-      value: 2.090041
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[3].value
@@ -618,11 +622,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].inSlope
-      value: 0.21288885
+      value: 0.04362313
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].inSlope
-      value: 0.04362313
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.AoeSettings.Settings.PullEnemiesSettings.FrontForceReduction
@@ -642,19 +646,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].inWeight
-      value: 0.33333334
-      objectReference: {fileID: 0}
-    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
-      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].outSlope
-      value: 0.21288885
-      objectReference: {fileID: 0}
-    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
-      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].inWeight
       value: 0.17459902
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
-      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].outSlope
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].outSlope
       value: 0.04362313
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].inWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
+      propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].outSlope
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ReturnToSenderSettings.MinDistanceToSender
@@ -666,11 +670,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[1].outWeight
-      value: 0.14607129
+      value: 0.33333334
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _shootSettings.Array.data[0].ShootSettings.StatsOverTime.Array.data[0]._animationCurve.m_Curve.Array.data[2].outWeight
-      value: 0.33333334
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7001415926878144592, guid: 5f9fb77dd71ca33438347d7bb2c43c73, type: 3}
       propertyPath: _manaOverchargeShootSettings.Array.data[0].ShootSettings.ProjectileSettings.ProjectileOverTimeSettings.AmountRange.Type
@@ -1049,7 +1053,7 @@ MonoBehaviour:
     _soulDamage: 0
     _soulDamagePercentage: 0
     _projectileSpeedPercentage: 0
-    _projectileSizePercentage: 0.1
+    _projectileSizePercentage: 0.03
     _projectileRangePercentage: 0.05
     _projectileKnockbackPercentage: 0
     _projectileBounceDamagePercentage: 0
@@ -1106,11 +1110,11 @@ MonoBehaviour:
     _greenHearts: 0
     _yellowHearts: 0
     _speed: 0
-    _criticalChance: 0.01
+    _criticalChance: 0
     _criticalDamage: 0
     _attackSpeedPercentage: 0
     _totalDamagePercentage: 0
-    _weaponDamagePercentage: 0
+    _weaponDamagePercentage: 0.01
     _speedPercentage: 0
     _elementalDamagePercentage: 0
     _normalDamage: 0
