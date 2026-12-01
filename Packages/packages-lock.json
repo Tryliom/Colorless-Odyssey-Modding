@@ -1,13 +1,13 @@
 {
   "dependencies": {
     "com.tryliom.colorless-core": {
-      "version": "https://github.com/Tryliom/Colorless-Core.git",
+      "version": "https://github.com/Tryliom/Colorless-Core.git#0.7.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.render-pipelines.universal": "17.5.0"
       },
-      "hash": "f4c15947e30575c084e684196740125c1b6c1f0b"
+      "hash": "5e7effe3152cc349d726f7091d344161a7dac807"
     },
     "com.tryliom.my-inspector": {
       "version": "https://github.com/Tryliom/MyInspector.git",

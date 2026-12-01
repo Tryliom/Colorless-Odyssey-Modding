@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "com.tryliom.colorless-core": "https://github.com/Tryliom/Colorless-Core.git",
+    "com.tryliom.colorless-core": "https://github.com/Tryliom/Colorless-Core.git#0.7.0",
     "com.tryliom.my-inspector": "https://github.com/Tryliom/MyInspector.git",
     "com.unity.2d.animation": "15.1.0",
     "com.unity.2d.aseprite": "5.0.3",
