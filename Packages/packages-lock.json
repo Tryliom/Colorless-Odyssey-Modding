@@ -7,7 +7,7 @@
       "dependencies": {
         "com.unity.render-pipelines.universal": "17.5.0"
       },
-      "hash": "5e7effe3152cc349d726f7091d344161a7dac807"
+      "hash": "92cb4326d84c74b75e844ec8275d02d16e4baa6b"
     },
     "com.tryliom.my-inspector": {
       "version": "https://github.com/Tryliom/MyInspector.git",

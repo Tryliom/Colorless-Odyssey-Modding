@@ -2,21 +2,16 @@ using UnityEngine;
 
 namespace MyMod
 {
-	public class CustomWeaponExample : MonoBehaviour
+	public class CustomWeaponExample : WeaponBehaviour
 	{
 		[SerializeField] private StatsData _statsGainForProjectileOnHit = new ();
 		[SerializeField] private StatsData _statsGainForWeaponOnKill = new ();
-    
-		private RunData RunData => RunData.Asset;
-    
-		private Weapon _weapon;
 
 		[SaveData] private int _kills;
     
 		private void OnEnable()
 		{
-			_weapon = GetComponent<Weapon>();
-			_weapon.SetupDataTarget(this);
+			Weapon.SetupDataTarget(this);
         
 			RunData.GameEvents.OnProjectileHit.Add(OnProjectileHit);
 			RunData.GameEvents.OnEnemyDeath.Add(OnEnemyDeath);
@@ -27,7 +22,7 @@ namespace MyMod
 	        
 				stats.Multiply(_kills);
 			
-				_weapon.InsideWeaponStats.AddStats(stats);
+				Weapon.InsideWeaponStats.AddStats(stats);
 			}
 		}
     
@@ -39,12 +34,12 @@ namespace MyMod
 
 		private void OnProjectileHit(Projectile projectile, Collider2D hit, bool isFullDamage)
 		{
-			if (_weapon.WeaponDropAnimator.IsActive()) return;
+			if (Weapon.WeaponDropAnimator.IsActive()) return;
 	    
 			var enemyComponent = RunData.EntityManager.GetEnemyComponents(hit.gameObject);
         
 			if (!enemyComponent || !enemyComponent.IsAnEnemy()) return;
-			if (!_weapon.GetProjectilesCreatedFromWeapon().Contains(projectile)) return;
+			if (!Weapon.GetProjectilesCreatedFromWeapon().Contains(projectile)) return;
         
 			// Apply stats gain to the projectile on hit
 			projectile.GetAdditionalStats().AddStats(_statsGainForProjectileOnHit);
@@ -56,7 +51,7 @@ namespace MyMod
 			if (!enemy.CountsAsKill) return;
 			if (!enemy.IsAnEnemy()) return;
 
-			_weapon.InsideWeaponStats.AddStats(_statsGainForWeaponOnKill);
+			Weapon.InsideWeaponStats.AddStats(_statsGainForWeaponOnKill);
 			_kills++;
 		}
 	}
