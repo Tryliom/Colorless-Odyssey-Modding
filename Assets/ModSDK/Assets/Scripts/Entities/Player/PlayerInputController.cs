@@ -5,14 +5,17 @@ using UnityEngine.InputSystem;
 
 public class PlayerInputController : MonoBehaviour
 {
-
-    
     [NonSerialized] public Vector2 MoveValue;
     [NonSerialized] public bool AttackValue;
     [NonSerialized] public bool SpecialAttackValue;
     [NonSerialized] public bool DashValue;
 	[NonSerialized] public bool PickupValue;
+	/// <summary>
+	/// Pickup key held, for the inputs not fed by <see cref="PlayerInput"/> (see <see cref="IsPickupHeld"/>).
+	/// </summary>
+	[NonSerialized] public bool PickupHeldValue;
 	[NonSerialized] public bool BuyValue;
+	[NonSerialized] public bool RerollValue;
     
     // Slots
 	[NonSerialized] public bool Slot1Value;
@@ -31,6 +34,26 @@ public class PlayerInputController : MonoBehaviour
 
 	[NonSerialized] public bool PressedAnyKey;
 
+	/// <summary>
+	/// True while the pickup key is held (revive of a ghost during a fight).
+	/// </summary>
+	public bool IsPickupHeld =>throw null;
+
+	/// <summary>
+	/// Input actions used by the player, with the saved keybinds applied (null without <see cref="PlayerInput"/>).
+	/// </summary>
+	public InputActionAsset Actions =>throw null;
+
+    /// <summary>
+    /// Player fed by this input, the local player when left null before <see cref="Awake"/>.
+    /// </summary>
+    [NonSerialized] public PlayerContext Owner;
+
+    /// <summary>
+    /// Ignores the keys of the player (e.g. while typing in the chat): the actions are disabled and the held values released.
+    /// </summary>
+    public void SetInputBlocked(bool blocked)
+{throw new System.NotImplementedException();}
     public void OnPlayerMove(InputValue context)
 {throw new System.NotImplementedException();}
     public void OnPlayerAttack(InputValue context)
@@ -58,6 +81,8 @@ public class PlayerInputController : MonoBehaviour
     public void OnEscape(InputValue context)
 {throw new System.NotImplementedException();}    
     public void OnPlayerBuy(InputValue context)
+{throw new System.NotImplementedException();}
+    public void OnPlayerReroll(InputValue context)
 {throw new System.NotImplementedException();}    
     public void OnGlossary(InputValue context)
 {throw new System.NotImplementedException();}

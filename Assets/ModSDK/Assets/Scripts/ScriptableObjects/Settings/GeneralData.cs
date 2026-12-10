@@ -9,8 +9,18 @@ public class GeneralData : ScriptableObject
     public bool AlwaysShowDetails;
     public bool LimitMaxSpeed ;
     public bool FollowCursor ;
+    [Tooltip("Always displays the hearts and the dashes of the player above its character")]
+    public bool AlwaysShowHealthAboveCharacter;
+    [Tooltip("Displays the current and best DPS at the top right of the player UI")]
+    public bool ShowDps;
+    [Tooltip("Displays every stat in the stats window, including the ones at 0")]
+    public bool ShowAllStats;
+    [Range(0f, 1f),Tooltip("Opacity of the projectiles, aoes and rays of the player")]
+    public float OwnAttacksOpacity ;
     
     public static void UpdateLanguage(Language language)
 {throw new System.NotImplementedException();}    
     public static Language GetLanguage()
+{throw new System.NotImplementedException();}    
+    public void OnShowDetailsChanged()
 {throw new System.NotImplementedException();}}

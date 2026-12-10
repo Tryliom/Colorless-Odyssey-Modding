@@ -727,12 +727,24 @@ private string GetToolAssignmentSummary()
     private float _currentChanceToApplyEffect;
     private int _currentEffectStacks;
 
+    /// <summary>
+    /// True when the last bounce of this projectile (<see cref="GameEvents.OnProjectileBounce"/>) was on an enemy, false on a wall or the ground.
+    /// </summary>
+    public bool IsLastBounceOnEnemy =>throw null;
+
     // Return to sender
     private bool _returnToSenderActive;
     private ReturnToSenderSettings _returnToSenderActiveSettings;
     
     private Transform _senderTransform;
 
+    /// <summary>
+    /// Player who created it (shooter of a player projectile), the local player when not set.
+    /// </summary>
+    public PlayerContext Owner =>throw null;
+
+    public void SetOwner(PlayerContext owner)
+{throw new System.NotImplementedException();}
     private void AssignMaterial()
     {
         var material = CombatMaterials.ResolveProjectile(_projectileMaterialType, _customMaterial, this);
@@ -782,6 +794,27 @@ private string GetToolAssignmentSummary()
     public List<ProjectileAttachedRaySettings> GetAttachedRays()
 {throw new System.NotImplementedException();}
     public float GetKnockback()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Copy of a projectile of a player of another machine: its bounces on the enemies come from its owner (<see cref="NetworkProjectiles"/>).
+    /// </summary>
+    public bool IsRemoteCopy =>throw null;
+
+    /// <summary>
+    /// Movement of this projectile sent to the copies of the other machines (start and bounces).
+    /// </summary>
+    public ProjectileNetworkState GetNetworkState()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// True for a copy waiting for the start (position, direction) of the projectile of its owner, see <see cref="StartNetworkSpawnSync"/>.
+    /// </summary>
+    public bool IsAwaitingNetworkSpawn =>throw null;
+
+    /// <summary>
+    /// Start or bounce of the projectile of the owner (another machine), applied to this copy. A bounce on an enemy is not done by
+    /// the copy itself (it goes through the enemies): its bounce event is raised here (speed gained by the bouncing ball, relics...).
+    /// </summary>
+    public void ApplyNetworkState(in ProjectileNetworkState state, bool isSpawn, bool isEnemyBounce)
 {throw new System.NotImplementedException();}    
     public void DestroyProjectile()
 {throw new System.NotImplementedException();}    
@@ -1030,6 +1063,14 @@ private string GetToolAssignmentSummary()
 {throw new System.NotImplementedException();}
     public void SetFromWeapon(WeaponId weaponName = default)
 {throw new System.NotImplementedException();}
+    /// <summary>Sets the mana paid for this projectile when it was shot.</summary>
+    public void SetManaCost(float manaCost)
+{throw new System.NotImplementedException();}
+    /// <summary>Mana paid for this projectile when it was shot, 0 if it did not cost mana.</summary>
+    public float GetManaCost() {throw new System.NotImplementedException();}
+    /// <summary>Returns the mana cost to refund on the first hit only, 0 for the next hits.</summary>
+    public float ConsumeManaRefund()
+{throw new System.NotImplementedException();}
     public bool IsFromWeapon()
 {throw new System.NotImplementedException();}
     public WeaponId GetWeaponName() {throw new System.NotImplementedException();}
@@ -1058,7 +1099,7 @@ private string GetToolAssignmentSummary()
 {throw new System.NotImplementedException();}    
     // Setup tools
 
-    [Button]
+    [Button,Foldout("Setup Tools")]
     private void ApplyMaterial()
     {
 	    AssignMaterial();

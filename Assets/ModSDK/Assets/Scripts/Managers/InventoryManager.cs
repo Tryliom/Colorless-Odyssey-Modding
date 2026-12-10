@@ -52,7 +52,8 @@ public class InventoryManager
     
     public readonly List<Action> OnUpdateWeapons ;
 
-    public InventoryManager(RunData runData)
+    public InventoryManager(RunData runData) {}
+    public InventoryManager(RunData runData, PlayerContext owner)
 {throw new System.NotImplementedException();}    
 	public void CopyState(PlayerState state)
 {throw new System.NotImplementedException();}
@@ -65,9 +66,31 @@ public class InventoryManager
 	 */
     public void OnPlayerSpawned()
 {throw new System.NotImplementedException();}
+    /// <summary>
+    /// Forgets the effects kept for the next scene by <see cref="OnChangeScene"/> (replaced by a loaded state).
+    /// </summary>
+    public void ClearStoredEffects()
+{throw new System.NotImplementedException();}
     public void OnChangeScene()
 {throw new System.NotImplementedException();}    
     public void OnEnterRoom()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Removes and destroys the relics invoked in the scene (kept in the inventory), e.g. when the player leaves the run.
+    /// </summary>
+    public void DestroyInvokedRelics()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// True while relics of this inventory are invoked in the scene (false once suspended by <see cref="SuspendRelics"/>).
+    /// </summary>
+    public bool HasInvokedRelics =>throw null;
+
+    /// <summary>
+    /// Removes the invoked relics from the scene while their owner is a ghost, so that they no longer react to anything.
+    /// Their data is kept in the inventory and their stats are kept as a frozen copy (the hearts given by the relics do not change).
+    /// <see cref="SetupRelics"/> invokes them again.
+    /// </summary>
+    public void SuspendRelics()
 {throw new System.NotImplementedException();}
     public void SetupRelics()
 {throw new System.NotImplementedException();}
@@ -77,6 +100,11 @@ public class InventoryManager
 {throw new System.NotImplementedException();}    
     public void RemoveAll()
 {throw new System.NotImplementedException();}    
+    /// <summary>
+    /// Copy of a player of another machine: shows the state of its relics sent by its owner.
+    /// </summary>
+    public void ApplyRelicNetworkStates(List<RelicNetworkState> states)
+{throw new System.NotImplementedException();}
     public List<Relic> GetRelics()
 {throw new System.NotImplementedException();}    
     public bool HasRelic(Type relicType)
@@ -129,11 +157,6 @@ public class InventoryManager
     public void UpdateWeaponData(bool isLeft, WeaponData weaponData)
 {throw new System.NotImplementedException();}
     public void SetWeapon(bool isLeft, WeaponData weaponData)
-{throw new System.NotImplementedException();}
-    /**
-     * The rarity unique doesn't count
-     */
-    public Rarity GetBestWeaponRarity()
 {throw new System.NotImplementedException();}
     public void SetupSpecialAbility()
 {throw new System.NotImplementedException();}    

@@ -65,7 +65,9 @@ public class PermanentData : ScriptableObject
     public TutorialState TutorialState ;
     // True once the player has fully released a charged shot, so the "hold" hint is never shown again
     public bool IsHoldHintDone;
-    
+    // True once the player has fired a charged shot on release, so the "hold" / "release" hint is never shown again
+    public bool IsReleaseHintDone;
+
     public TimeStore PlayTime ;
     
     public List<RunState> LastRuns ;
@@ -73,7 +75,10 @@ public class PermanentData : ScriptableObject
     // Discovered things
     public WeaponDiscoveredDictionary Weapons ;
     public RelicDiscoveredDictionary Relics ;
-    
+
+    // Counters kept between the runs (entities seen and defeated, ...)
+    public Statistics Statistics ;
+
     /**
      * Him class, a class where you choose which part of other classes you want to use.
      *

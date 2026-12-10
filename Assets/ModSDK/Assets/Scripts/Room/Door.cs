@@ -26,11 +26,18 @@ public class Door : MonoBehaviour
 {
     
     public SpriteRenderer DoorRenderer =>throw null;
-    
+    public Collider2D WaitingZone =>throw null;
+    public bool IsOpened =>throw null;
+
     public void Init()
 {throw new System.NotImplementedException();}
     public void OpenDoor()
-{throw new System.NotImplementedException();}    
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Replaces the reward of this door while keeping its modifiers (admin menu), the display is updated if the door is opened.
+    /// </summary>
+    public void ReplaceReward(Reward reward)
+{throw new System.NotImplementedException();}
     public void SetReward(Reward reward)
 {throw new System.NotImplementedException();}    
     public void SetSide(bool isRight)
@@ -40,4 +47,19 @@ public class Door : MonoBehaviour
     public Reward GetReward()
 {throw new System.NotImplementedException();}
 	public List<Modifier> GetModifiers()
+{throw new System.NotImplementedException();}
+	/// <summary>
+	/// Adds a modifier to the next room of this door (ignored if already present) and updates the displayed modifiers.
+	/// </summary>
+	public void AddModifier(Modifier modifier)
+{throw new System.NotImplementedException();}
+	/// <summary>
+	/// Removes all the modifiers of the next room of this door and updates the displayed modifiers.
+	/// </summary>
+	public void ClearModifiers()
+{throw new System.NotImplementedException();}
+	/// <summary>
+	/// Takes the door with every player (the local player entered it, or a player of another machine did).
+	/// </summary>
+	public void Enter()
 {throw new System.NotImplementedException();}}

@@ -21,6 +21,7 @@ public enum EffectName
     NormalDamageBuff, NormalDamagePercentageBuff, NormalDamageDebuff, NormalDamagePercentageDebuff,
     SummonDamageReductionBuff, SummonDamageReductionDebuff,
     ThermalReaction, Acid, CriticalGuarantee, PsionicChargeEffect, IllOmenEffect,
+    Haunted,
 }
 
 public static class EffectNameExtensions
@@ -69,6 +70,14 @@ public class Effect
     protected EnemyHealthManager HealthManager =>throw null;
     protected EnemyPattern PatternManager =>throw null;
     protected EffectManager EffectManager =>throw null;
+    /// <summary>
+    /// Player the effect is attached to, null if attached to an enemy.
+    /// </summary>
+    /// <summary>
+    /// Player owning what the effect spawns: the player it is attached to, the local player otherwise (null).
+    /// </summary>
+    protected PlayerContext OwnerContext =>throw null;
+    protected PlayerComponents PlayerAttachedTo =>throw null;
     protected Transform Transform =>throw null;
 
     /**
@@ -76,6 +85,15 @@ public class Effect
      * Must be used per example to search a specific enemy component with his ID
      */
     public virtual void OnInit() {throw new System.NotImplementedException();}
+    /// <summary>
+    /// Online: extra data of this effect sent with it when it is applied on a synchronized enemy (see <see cref="NetworkEnemies.SendEffect"/>),
+    /// given back to <see cref="SetNetworkData"/> on the other machines. <paramref name="origin"/> is the source of the effect.
+    /// </summary>
+    public virtual string GetNetworkData(SourceOrigin origin) {throw new System.NotImplementedException();}
+    /// <summary>
+    /// Online: extra data received with this effect (see <see cref="GetNetworkData"/>), before it is added.
+    /// </summary>
+    public virtual void SetNetworkData(string data) {throw new System.NotImplementedException();}
     /**
      * Called only when adding the effect on an entity
      */
@@ -97,7 +115,18 @@ public class Effect
     public int GetStacks()
 {throw new System.NotImplementedException();}    
     public void DecreaseStacks(int number = 1)
-{throw new System.NotImplementedException();}    
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Player who applied this effect (its weapon, relic, ability or ally), the player having it when none (own buff).
+    /// </summary>
+    public PlayerContext SourceOwner =>throw null;
+
+    /// <summary>
+    /// Owner of what this effect spawns (projectiles, aoes): the player of another machine who applied it, whose hits stay ignored here
+    /// (its owner sends them), otherwise the player having it.
+    /// </summary>
+    protected PlayerContext SpawnOwner =>throw null;
+
     public void AttachToGameObject(GameObject gameObject, EnemyComponents enemyComponents = null, SourceOrigin origin = null)
 {throw new System.NotImplementedException();}    
     /**

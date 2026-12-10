@@ -49,11 +49,12 @@ namespace MyMod
 			projectile.GetAdditionalStats().AddStats(_statsGainForProjectileOnHit);
 		}
     
-		private void OnEnemyDeath(EnemyComponents enemy)
+		private void OnEnemyDeath(EnemyComponents enemy, Damage damage)
 		{
 			// Removed without being killed: no reward nor effect
 			if (!enemy.CountsAsKill) return;
 			if (!enemy.IsAnEnemy()) return;
+			if (!damage.Origin.FromWeapon || damage.Origin.FromWeaponComponent != Weapon) return;
 
 			Weapon.AdditionalStats.AddStats(_statsGainForWeaponOnKill);
 			_kills++;

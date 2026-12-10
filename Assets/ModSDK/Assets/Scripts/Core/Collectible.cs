@@ -26,8 +26,25 @@ public class Collectible : GroundItem
 
     protected RunData RunData =>throw null;
 
+    /// <summary>
+    /// Player collecting (or using) this collectible: the nearest player on the ground, the holder once in an inventory.
+    /// </summary>
+    public PlayerContext Owner =>throw null;
+
+    /// <summary>
+    /// Spawned player collecting (or using) this collectible.
+    /// </summary>
+    protected PlayerComponents Player =>throw null;
+
+    public void SetCollector(PlayerContext collector)
+{throw new System.NotImplementedException();}
     public override CollectibleType GetCollectibleType() {throw new System.NotImplementedException();}    
-    protected virtual void OnStart() {throw new System.NotImplementedException();}    
+    protected virtual void OnStart() {throw new System.NotImplementedException();}
+    /// <summary>
+    /// True for a collectible only the ghosts (dead players) of this machine attract and pick up.
+    /// </summary>
+    protected virtual bool IsForGhosts =>throw null;
+    
     protected void PickedUp()
 {throw new System.NotImplementedException();}
     public void Use()

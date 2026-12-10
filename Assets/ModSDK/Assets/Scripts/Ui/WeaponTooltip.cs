@@ -29,7 +29,20 @@ public class WeaponTooltip : MonoBehaviour
     /// </summary>
     public bool HasMinifiedDescription =>throw null;
 
+    /// <summary>
+    /// Rebuilds the description text, using the minified version unless details are shown.
+    /// </summary>
+    /// <summary>
+    /// Always shows the detailed description, whatever the "more/less details" state (e.g. glossary).
+    /// </summary>
+    public void ForceDetails(bool force)
+{throw new System.NotImplementedException();}
     public void Display(WeaponInfoExtractor weaponInfo, bool displayPickup = false, bool displayReroll = false, bool displayGlossary = false, bool displayRecycler = false)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Displays (or updates) the buy hint of a shop item as the first hint, below the tooltip.
+    /// </summary>
+    public void SetBuyHint(string text)
 {throw new System.NotImplementedException();}
     public void Close()
 {throw new System.NotImplementedException();}}

@@ -64,8 +64,10 @@ public class RunData : ScriptableObject
     public List<GameObject> DebugItemsSpawned ;
     public int DebugStartGold;
     public int DebugStartRerolls;
-    [Tooltip("Spawned with ctrl + F5 in debug mode")]
-    public EnemyId DebugEnemyToSpawn;
+    [Tooltip("Loadout saved from the admin menu (character, relics, weapons, ground items, gold, rerolls), loaded with F3. Empty = none")]
+    public string DebugLoadout;
+
+    public bool HasDebugLoadout =>throw null;
     
     [Header("Data")]
     public RoomData RoomData;
@@ -77,15 +79,21 @@ public class RunData : ScriptableObject
     public RewardData RewardData;
     public TagData TagData;
     public IconData IconData;
+    public InputIconData InputIconData;
     public EffectData EffectData;
     public CollectibleData CollectibleData;
     public PrefabData PrefabData;
+    /// <summary>
+    /// Templates of the color hearts, each player uses its own copies (<see cref="PlayerContext.ColorHearts"/>).
+    /// </summary>
     public List<ColorHeart> ColorHearts;
     
     [Header("Save")]
     public PermanentData PermanentData;
     public PermanentData DefaultPermanentData;
     public GeneralData GeneralData;
+    public MultiplayerData MultiplayerData;
+    public KeybindData KeybindData;
     public int SaveIndex;
     public ulong CurrentFrameDamage { get; set; }
     public float Dps { get; private set; }
@@ -93,21 +101,23 @@ public class RunData : ScriptableObject
     public readonly DamageDealtDictionary DamageDealtPerType ;
     
     [Header("Managers")]
-    public InventoryManager InventoryManager;
     public EntityManager EntityManager;
-    public HeartManager HeartManager;
-    public DashManager DashManager;
     public TimeStorage TimeStorage;
-    public GameEvents GameEvents ;
+
+    /// <summary>
+    /// Events of the current game, recreated on each scene change: the permanent statistics listen to each new instance.
+    /// </summary>
+    public GameEvents GameEvents
+    {
+        get
+=>throw null;        set
+=>throw null;    }
     public SteamAchievements SteamAchievements;
     public CollectibleManager CollectibleManager;
     public DecorationManager DecorationManager;
     public ImageMoverManager ImageMoverManager;
     public CameraManager CameraManager;
     public FModManager FModManager;
-    
-    public GameObject ClassType;
-    public ClassTypeEnum ClassTypeEnum;
 
     // Run data section
     public ThemeColor CurrentThemeColor;
@@ -129,6 +139,9 @@ public class RunData : ScriptableObject
     
     // Rooms done without taking damage
     public int PerfectRooms;
+    
+    // Ghosts revived by the other players in this run, the revives cost more after some (synced by the revive messages)
+    public int ReviveCount;
     
     // In menu
     public bool InMenu;
@@ -172,7 +185,6 @@ public class RunData : ScriptableObject
     public GrowingUIImage GrowingUIImage;
     public Glossary Glossary;
     public Recycler Recycler;
-    public PlayerInputController PlayerInputController;
     public RelicsMenu RelicsMenu;
     public BackRoom BackRoom;
 	public RoomTheme RoomTheme;
@@ -186,39 +198,134 @@ public class RunData : ScriptableObject
 	public List<ShopSlot> ShopSlots ;
 	public List<Structure> Structures ;
     
-    // Player section
-    public PlayerComponents Player;
-
     // Next room data section
     public Room NextRoom;
     public EnemyRoomComposition NextRoomEnemies;
     public NextRoomReward NextRoomReward;
-    public readonly List<PlayerAllyData> PlayerAllies ;
-    // Mana carried over a scene change (the player and its mana manager are destroyed), negative when nothing is stored
-    public float StoredMana ;
 
-    /**
-     * Total stats of the weapon calculated for the frame, reset every frame
-     */
-    public StatsData FinalStats ;
-    /**
-     * Stats that are up by collecting items, etc., are kept for the run
-     */
-    public StatsData AdditionalStats ;
-    /**
-     * Temp stats that are applied on next frame on FinalStats and reset every frame
-     */
-    public StatsData TempStats ;
-    public List<StatsData> RelicStats ;
-    
+    /// <summary>
+    /// Every player of the run, the first one always exists.
+    /// </summary>
+    public List<PlayerContext> Players
+    {
+	    get
+=>throw null;    }
+
+    /// <summary>
+    /// Health of the enemies added per player beyond the first one (+100%).
+    /// </summary>
+    public const float EnemyHealthPerExtraPlayer = 1f;
+    /// <summary>
+    /// Number of enemies added per player beyond the first one (+50%).
+    /// </summary>
+    public const float EnemyCountPerExtraPlayer = 0.5f;
+
+    /// <summary>
+    /// Number of players beyond the first one (local and online), the same on every machine of the session.
+    /// </summary>
+    public int ExtraPlayerCount =>throw null;
+
+    /// <summary>
+    /// True with several players (online or local test bed): the menus do not stop the time anymore.
+    /// </summary>
+    public bool IsMultiplayer =>throw null;
+
+    /// <summary>
+    /// Identifies the current room of the run (endless loop, level, sub level), the same on every machine.
+    /// </summary>
+    public long RoomKey =>throw null;
+
+    public float EnemyHealthMultiplier =>throw null;
+    public float EnemyCountMultiplier =>throw null;
+
+    /// <summary>
+    /// Multiplier of the number of enemies in the next room: players and bonus of the reward of the room.
+    /// </summary>
+    public float RoomEnemyCountMultiplier
+    {
+        get
+=>throw null;    }
+
+    /// <summary>
+    /// Player controlled by this machine.
+    /// The per-player shortcuts below (<see cref="Player"/>, <see cref="InventoryManager"/>, <see cref="FinalStats"/>...) target it:
+    /// they are kept for the code not migrated yet, new code should go through the owner (<see cref="PlayerContext"/>) of the object.
+    /// </summary>
+    public PlayerContext LocalPlayer =>throw null;
+
+    /// <summary>
+    /// Player using the menus and structures (relic selector, weapon change, synthesizer, altar, class viewer, chests...):
+    /// the last player who interacted with one, the local player by default. Online, it is always the local player (each machine has its own menus).
+    /// </summary>
+    public PlayerContext MenuPlayer
+    {
+	    get =>throw null;	    set =>throw null;    }
+
+    public PlayerComponents Player { get =>throw null;set =>throw null;}
+    public InventoryManager InventoryManager { get =>throw null;set =>throw null;}
+    public HeartManager HeartManager { get =>throw null;set =>throw null;}
+    public DashManager DashManager { get =>throw null;set =>throw null;}
+    public PlayerInputController PlayerInputController { get =>throw null;set =>throw null;}
+    public GameObject ClassType { get =>throw null;set =>throw null;}
+    public ClassTypeEnum ClassTypeEnum { get =>throw null;set =>throw null;}
+    public List<PlayerAllyData> PlayerAllies =>throw null;
+    public float StoredMana { get =>throw null;set =>throw null;}
+    public StatsData FinalStats =>throw null;
+    public StatsData AdditionalStats =>throw null;
+    public StatsData TempStats =>throw null;
+    public List<StatsData> RelicStats =>throw null;
+    public Dictionary<Tag, int> PlayerTags =>throw null;
+
+    /// <summary>
+    /// Keeps the states of the other players of a loaded run, given back when they join (<see cref="TakePendingPlayerState"/>).
+    /// </summary>
+    public void SetPendingPlayerStates(List<PlayerState> states)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Saved state of the player <paramref name="playerId"/> in the loaded run, null if none. The state is given only once.
+    /// </summary>
+    public IReadOnlyList<PlayerState> PendingPlayerStates =>throw null;
+
+    public PlayerState TakePendingPlayerState(string playerId)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Adds a new player to the run (local test bed for now, network later).
+    /// </summary>
+    public PlayerContext AddPlayer()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Player of the run with the id <paramref name="playerId"/>, null if none.
+    /// </summary>
+    public PlayerContext GetPlayer(string playerId)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Removes <paramref name="player"/> (other than the local one) from the run: its spawned player, cursor and relics are destroyed.
+    /// </summary>
+    public void RemovePlayer(PlayerContext player)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Removes every player except the first one.
+    /// </summary>
+    public void RemoveExtraPlayers()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Instantiates the class of <paramref name="player"/> at <paramref name="position"/>, the spawned <see cref="PlayerComponents"/> registering itself on it.
+    /// </summary>
+    public PlayerComponents SpawnPlayer(PlayerContext player, Vector3 position)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// The players go through each other: they cannot push or block each other.
+    /// </summary>
+    public void IgnoreCollisionsBetweenPlayers(PlayerComponents components)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Context of the player being instantiated by <see cref="SpawnPlayer"/>, the local player otherwise (player already in the scene).
+    /// </summary>
+    public PlayerContext ConsumeSpawningPlayer()
+{throw new System.NotImplementedException();}
     public Vector3 MouseWorldPosition;
     public Vector3 MouseUIPosition;
 
-    /**
-     * Keeps track of the tags that the player has unlocked during the run. This is used to determine which relics can be picked up.
-     */
-    public readonly Dictionary<Tag, int> PlayerTags ;
-    
     /**
      * Get the singleton asset of RunData
      */
@@ -226,6 +333,39 @@ public class RunData : ScriptableObject
     public static Camera MainCamera =>throw null;
     
     public void Update()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Loads or reloads the mod of the TestMod folder. A loaded mod enables the mod testing and the admin tools.
+    /// </summary>
+    public void ReloadMod()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Displays <paramref name="text"/> in a reserved display slot for <paramref name="duration"/> seconds.
+    /// </summary>
+    public void DisplayMessage(string text, float duration)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Saves the character, its inventory (relics, weapons, gold, rerolls...) and the items on the ground in <see cref="DebugLoadout"/>.
+    /// </summary>
+    public bool SaveDebugLoadout()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Restores <see cref="DebugLoadout"/> in the current level: the room is reloaded (without enemies) with the saved
+    /// character, inventory and items on the ground. Returns false when there is no valid loadout.
+    /// </summary>
+    public bool LoadDebugLoadout()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// The hub is always loaded like usual (never from a saved room, even when already in it: its structures would be doubled),
+    /// only the items on the ground of <paramref name="roomState"/> are restored. Called after <see cref="RoomState.LoadState"/>.
+    /// </summary>
+    public void LoadHubFromState(RoomState roomState)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Online guest already in game: leaves the current scene like a level change and loads the run of the host.
+    /// A menu opened while joining (multiplayer page of the pause menu) stopped the time and the movements: they are given back.
+    /// </summary>
+    public void LoadHostRun(RunState run, string localPlayerId)
 {throw new System.NotImplementedException();}
     public void FixedUpdate()
 {throw new System.NotImplementedException();}    
@@ -237,15 +377,27 @@ public class RunData : ScriptableObject
 {throw new System.NotImplementedException();}    
     public void SetupRightWeapon()
 {throw new System.NotImplementedException();}
+    /// <summary>
+    /// Compiles the stats of every spawned player.
+    /// </summary>
     public void CompileStats()
 {throw new System.NotImplementedException();}    
     public float GetSpeed()
 {throw new System.NotImplementedException();}    
     public void SetClassType(GameObject classType)
 {throw new System.NotImplementedException();}
+    /// <summary>
+    /// Gives the class <paramref name="classType"/> to <paramref name="player"/>: resets its hearts, dashes, stats and inventory, then gives the starting weapons, ability and passive relics of the class.
+    /// Only the local player saves it as the last class used and is respawned here, the other players are respawned by their owner.
+    /// </summary>
+    public void SetClassType(PlayerContext player, GameObject classType)
+{throw new System.NotImplementedException();}
     public void DropWeapon(WeaponData weaponData)
 {throw new System.NotImplementedException();}
-    public void DropWeapon(WeaponData weaponData, Vector3 position)
+    /// <summary>
+    /// Drops the weapon of <paramref name="weaponData"/> on the ground, it appears for the players of other machines too.
+    /// </summary>
+    public Weapon DropWeapon(WeaponData weaponData, Vector3 position)
 {throw new System.NotImplementedException();}
     public void GoToNextRoom()
 {throw new System.NotImplementedException();}    
@@ -263,7 +415,11 @@ public class RunData : ScriptableObject
 {throw new System.NotImplementedException();}    
     public void AddExperienceToWeapon(WeaponId weaponName, int experience)
 {throw new System.NotImplementedException();}    
-    public Rarity GetWeaponRarity(float bonusLevel)
+    /// <summary>
+    /// Random rarity of a weapon from the rarity weights of <see cref="WeaponsData"/> (same system as the relics), rolled with the
+    /// weapon stream of <paramref name="player"/> (the local player by default), or with <paramref name="randomSource"/>.
+    /// </summary>
+    public Rarity GetWeaponRarity(PlayerContext player = null, SeededRandom randomSource = null)
 {throw new System.NotImplementedException();}
     public bool Roll(float chance, bool isFullDamage = true)
 {throw new System.NotImplementedException();}
@@ -294,6 +450,31 @@ public class RunData : ScriptableObject
     public int GetLevelRatioForPlayer()
 {throw new System.NotImplementedException();}
     public bool IsPlayerDead()
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Shows or hides every spawned player (room transitions, end screen...).
+    /// </summary>
+    public void SetPlayersActive(bool active)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Finds the spawned player whose trigger hitbox is <paramref name="collider"/>.
+    /// </summary>
+    public bool TryGetPlayer(Collider2D collider, out PlayerComponents player)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Finds the spawned player whose root is <paramref name="gameObject"/>.
+    /// </summary>
+    public bool TryGetPlayer(GameObject gameObject, out PlayerComponents player)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Spawned player nearest to <paramref name="position"/>, the local player if none is spawned.
+    /// </summary>
+    public PlayerComponents GetNearestPlayer(Vector3 position, bool onlyThisMachine = false)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// True if every player of the run is dead.
+    /// </summary>
+    public bool AreAllPlayersDead()
 {throw new System.NotImplementedException();}    
     public void ReloadAltarRelics()
 {throw new System.NotImplementedException();}    
@@ -322,13 +503,19 @@ public class RunData : ScriptableObject
      */
     public float GetAngleToNearestEnemy(Vector3 fromPosition = default, float fallbackAngle = 0f)
 {throw new System.NotImplementedException();}
-    public bool CanSummon(EnemyId ally)
+    /// <summary>
+    /// True if <paramref name="owner"/> (the local player by default) can summon <paramref name="ally"/>: weak allies are not limited,
+    /// the others are limited by the max summon of the owner (each player has its own limit).
+    /// </summary>
+    public bool CanSummon(EnemyId ally, PlayerContext owner = null)
 {throw new System.NotImplementedException();}
     public bool IsRelicDiscovered(Relic relic)
 {throw new System.NotImplementedException();}
     public string GetLevelText()
 {throw new System.NotImplementedException();}    
     public string GetLevelText(RunState runState)
+{throw new System.NotImplementedException();}
+    public string GetLevelText(int mainLevel, int subLevel, bool endless, int endlessLoop, EnemyId bossName = default)
 {throw new System.NotImplementedException();}
     /**
      * Will recalculate the ideal position for falling projectile to be above the top of the screen

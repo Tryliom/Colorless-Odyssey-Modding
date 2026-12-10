@@ -8,9 +8,14 @@ using UnityEngine;
 /// Mana regenerates passively based on player stats; each mana weapon shot consumes from this shared pool.
 /// Only one weapon can be in overcharge at a time, enforced via reservation.
 /// </summary>
-public class PlayerManaManager : MonoBehaviour
+public class PlayerManaManager : PlayerBehaviour
 {
 
+	/// <summary>
+	/// True if <paramref name="spriteRenderer"/> is a part of the mana bar (its alpha is driven by this manager).
+	/// </summary>
+	public bool IsBarRenderer(SpriteRenderer spriteRenderer)
+{throw new System.NotImplementedException();}
 	// -------------------------------------------------------------------------
 	// Mana accessors
 	// -------------------------------------------------------------------------
@@ -33,6 +38,13 @@ public class PlayerManaManager : MonoBehaviour
 	public void AddMana(AmountEvent amountEvent)
 {throw new System.NotImplementedException();}
 	/// <summary>
+	/// Called when a projectile, aoe or ray of this player hits an enemy: refunds a part of its mana cost on its first hit,
+	/// and gives a part of the passive regeneration on a kill. Ignored for shots that did not cost mana.
+	/// The mana is brought back by a mana restoring projectile launched from the hit position.
+	/// </summary>
+	public void OnManaShotHit(SourceOrigin origin, bool isKill, Vector3 hitPosition)
+{throw new System.NotImplementedException();}
+	/// <summary>
 	/// Consumes the specified amount of mana (need to be negative). Does not check for overcharge reservation; use CanUseMana() first.
 	/// </summary>
 	/// <param name="amountEvent"></param>
@@ -46,6 +58,9 @@ public class PlayerManaManager : MonoBehaviour
 	/// Attempts to reserve the overcharge slot.
 	/// Returns true if successful; false if another weapon is already in overcharge.
 	/// </summary>
+	/// <summary>True while a weapon is in its mana overcharge (the reservation is taken).</summary>
+	public bool IsManaOverchargeReserved =>throw null;
+
 	public bool TryReserveManaOvercharge()
 {throw new System.NotImplementedException();}
 	/// <summary>Releases the overcharge reservation, allowing another weapon to enter overcharge.</summary>

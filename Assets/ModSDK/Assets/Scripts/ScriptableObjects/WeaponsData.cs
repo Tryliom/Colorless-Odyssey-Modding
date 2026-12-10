@@ -10,9 +10,14 @@ public class WeaponsData : ScriptableObject
 {
 
 public StatsData PerfectTimingBoostStats ;
+
+    /// <summary>
+    /// Rolls a rarity from Common to Legendary with the rarity weights.
+    /// </summary>
+    public Rarity RollRarity(SeededRandom random)
+{throw new System.NotImplementedException();}    
     
-    
-    public Weapon GetRandomWeapon(Rarity rarity, ThemeColor themeColor = default, WeaponId excludeWeaponName = default)
+    public Weapon GetRandomWeapon(Rarity rarity, ThemeColor themeColor = default, WeaponId excludeWeaponName = default, PlayerContext player = null, SeededRandom randomSource = null)
 {throw new System.NotImplementedException();}    
     public Weapon GetWeaponByName(WeaponId weaponName)
 {throw new System.NotImplementedException();}    

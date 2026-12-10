@@ -11,6 +11,11 @@ public class SpriteRendererData
     public GameObject GameObject;
     public Transform Transform;
 
+    /// <summary>
+    /// True while following the GameObject given to <see cref="AttachTo"/> (false once it was inactive or destroyed).
+    /// </summary>
+    public bool IsAttached =>throw null;
+
     public void Enable(Action onDisable)
 {throw new System.NotImplementedException();}    
     public void Disable()
@@ -100,6 +105,12 @@ public class PoolingManager : MonoBehaviour
     public void PrewarmAoe(AoeId type, int count)
 {throw new System.NotImplementedException();}
     public Aoe CreateAoe(AoeId type, Vector3 position, bool playerTeam)
+{throw new System.NotImplementedException();}
+    /// <summary>
+    /// Active projectile of <paramref name="type"/> owned by <paramref name="owner"/> nearest to <paramref name="position"/>, null if none is
+    /// closer than <paramref name="distance"/> plus the distance it travels in <paramref name="latency"/> seconds.
+    /// </summary>
+    public Projectile FindNearestProjectile(ProjectileId type, Vector2 position, PlayerContext owner, float distance, float latency, bool onlyAwaitingSpawn = false)
 {throw new System.NotImplementedException();}
     public Projectile CreateProjectile(ProjectileId type, Vector3 position, bool playerTeam)
 {throw new System.NotImplementedException();}
