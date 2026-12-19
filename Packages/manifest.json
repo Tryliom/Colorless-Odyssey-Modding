@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.rlabrecque.steamworks.net": "https://github.com/rlabrecque/Steamworks.NET.git?path=/com.rlabrecque.steamworks.net",
     "com.tryliom.colorless-core": "https://github.com/Tryliom/Colorless-Core.git#0.7.0",
     "com.tryliom.my-inspector": "https://github.com/Tryliom/MyInspector.git",
     "com.unity.2d.animation": "15.1.0",

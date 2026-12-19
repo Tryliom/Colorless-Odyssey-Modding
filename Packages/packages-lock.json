@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.rlabrecque.steamworks.net": {
+      "version": "https://github.com/rlabrecque/Steamworks.NET.git?path=/com.rlabrecque.steamworks.net",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "ea51b029a5dbcb47a99d3c1fac930b811672ed32"
+    },
     "com.tryliom.colorless-core": {
       "version": "https://github.com/Tryliom/Colorless-Core.git#0.7.0",
       "depth": 0,
@@ -9,14 +16,14 @@
         "com.unity.ugui": "2.5.0",
         "com.unity.localization": "1.5.12"
       },
-      "hash": "fbde5106a79671dfee53b510c85c7c662dade537"
+      "hash": "5650c1ff8eeee168c2d15d24f315b8bdcefbf3c5"
     },
     "com.tryliom.my-inspector": {
       "version": "https://github.com/Tryliom/MyInspector.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "5ce2d02c60988eab020ed4b1b218d38096451b80"
+      "hash": "ab016183c2221072138b3f85a51c9eb64ea2cd53"
     },
     "com.unity.2d.animation": {
       "version": "15.1.0",
