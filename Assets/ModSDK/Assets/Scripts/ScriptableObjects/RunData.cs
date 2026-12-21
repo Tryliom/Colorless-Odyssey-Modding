@@ -53,6 +53,9 @@ public class RunData : ScriptableObject
     public bool ExpoMode;
     public bool LanMode; // Unlock all classes at level 1 and altar but no color shard gain
     public bool AskLanguageOnStart;
+
+    public const uint FullGameAppId = ColorlessOdyssey.ModPaths.WorkshopAppId;
+    public const uint DemoAppId = 2898860;
     
     [Title("Debug"),InfoBox("Start game with these items when isDebug is enabled")]
     [ValueDropdown(nameof(GetRelicOptions))]
@@ -97,6 +100,7 @@ public class RunData : ScriptableObject
     public PermanentData DefaultPermanentData;
     public GeneralData GeneralData;
     public MultiplayerData MultiplayerData;
+    public GraphicsData GraphicsData;
     public KeybindData KeybindData;
     public int SaveIndex;
     public ulong CurrentFrameDamage { get; set; }
@@ -362,8 +366,11 @@ public class RunData : ScriptableObject
     /**
      * Get the singleton asset of RunData
      */
-    public static RunData Asset =>throw null;
+    public static RunData Asset => _asset ??= Resources.Load<RunData>("Datas/RunData");
     public static Camera MainCamera =>throw null;
+    
+    // DO NOT ACCESS THIS DIRECTLY. USE RunData.Asset INSTEAD.
+    private static RunData _asset;
     
     public void Update()
 {throw new System.NotImplementedException();}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: MyMod Glossary
+  m_EditorClassIdentifier: Unity.Localization.Editor::UnityEditor.Localization.StringTableCollection
+  m_SharedTableData: {fileID: 11400000, guid: db5b3b9dca67e9c4db57e887a7acab48, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: b548eb1216960c446abbbcdd1e01f608, type: 2}
+  - {fileID: 11400000, guid: 8d1dc23b61a118e4086a843d1327a4cb, type: 2}
+  - {fileID: 11400000, guid: fa71ad5d20360494ca9160a29373e64d, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

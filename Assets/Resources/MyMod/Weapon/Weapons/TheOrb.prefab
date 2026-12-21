@@ -1067,6 +1067,7 @@ MonoBehaviour:
     _controlledShots: 0
     _dashCharges: 0
     _dashCooldownReductionPercentage: 0
+    _abilityCharges: 0
     _aoeDamagePercentage: 0
     _aoeRadiusPercentage: 0
     _aoeCriticalChance: 0
@@ -1144,6 +1145,7 @@ MonoBehaviour:
     _controlledShots: 0
     _dashCharges: 0
     _dashCooldownReductionPercentage: 0
+    _abilityCharges: 0
     _aoeDamagePercentage: 0
     _aoeRadiusPercentage: 0
     _aoeCriticalChance: 0

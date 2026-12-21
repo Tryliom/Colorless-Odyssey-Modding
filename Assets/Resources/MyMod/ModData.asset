@@ -26,3 +26,4 @@ MonoBehaviour:
   - {fileID: 7650754200205634704, guid: a58b20999a2968346b81abcbf734662c, type: 3}
   Rays: []
   Aoes: []
+  _localization: {fileID: 11400000, guid: eb3fa6d2a7009d24d96011b6e6b0c9d0, type: 2}
